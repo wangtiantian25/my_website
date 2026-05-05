@@ -1,0 +1,52 @@
+<svg width="960" height="1200" viewBox="0 0 960 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="1200" rx="72" fill="url(#bg)" />
+  <circle cx="731" cy="204" r="148" fill="url(#glow)" fill-opacity="0.9" />
+  <circle cx="210" cy="937" r="188" fill="url(#glowSecondary)" fill-opacity="0.8" />
+  <path d="M278 838C278 726.439 368.439 636 480 636C591.561 636 682 726.439 682 838V866H278V838Z" fill="#101827" fill-opacity="0.9" />
+  <path d="M377 431C377 373.01 424.01 326 482 326C539.99 326 587 373.01 587 431V540C587 597.99 539.99 645 482 645C424.01 645 377 597.99 377 540V431Z" fill="url(#skin)" />
+  <path d="M382 386C382 310.902 442.902 250 518 250H529C604.098 250 665 310.902 665 386V450H591V406C591 364.026 556.974 330 515 330C473.026 330 439 364.026 439 406V450H382V386Z" fill="#08101E" />
+  <path d="M340 851C340 755.455 417.455 678 513 678C608.545 678 686 755.455 686 851V912H340V851Z" fill="url(#coat)" />
+  <path d="M458 685H542L575 765L516 827L426 760L458 685Z" fill="url(#collar)" />
+  <path d="M412 469C412 430.892 442.892 400 481 400C519.108 400 550 430.892 550 469V537C550 575.108 519.108 606 481 606C442.892 606 412 575.108 412 537V469Z" fill="url(#skinSoft)" />
+  <path d="M426 468C426 441.49 447.49 420 474 420H489C515.51 420 537 441.49 537 468V484H426V468Z" fill="#FFDFC7" />
+  <circle cx="452" cy="506" r="9" fill="#101827" />
+  <circle cx="514" cy="506" r="9" fill="#101827" />
+  <path d="M453 558C471.56 573.115 495.44 573.115 514 558" stroke="#A25A54" stroke-width="10" stroke-linecap="round" />
+  <path d="M439 468C452.333 456.667 468.6 452.4 487.8 455.2" stroke="#101827" stroke-width="10" stroke-linecap="round" />
+  <path d="M526 468C512.667 456.667 496.4 452.4 477.2 455.2" stroke="#101827" stroke-width="10" stroke-linecap="round" />
+  <path d="M385 448C385 380.621 439.621 326 507 326H538C605.379 326 660 380.621 660 448V486H596V457C596 424.967 570.033 399 538 399H507C474.967 399 449 424.967 449 457V486H385V448Z" fill="#111B2D" fill-opacity="0.94" />
+  <path d="M463 720L514 827L571 735" stroke="#7DD3FC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="128" y="112" width="228" height="52" rx="26" fill="#E0F2FE" fill-opacity="0.1" stroke="#67E8F9" stroke-opacity="0.45" />
+  <text x="164" y="145" fill="#E2E8F0" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="4">ABOUT ME</text>
+  <defs>
+    <linearGradient id="bg" x1="134" y1="92" x2="816" y2="1108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A" />
+      <stop offset="0.48" stop-color="#111C31" />
+      <stop offset="1" stop-color="#09101D" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(731 204) rotate(90) scale(148)">
+      <stop stop-color="#67E8F9" />
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowSecondary" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 937) rotate(90) scale(188)">
+      <stop stop-color="#A855F7" />
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="skin" x1="482" y1="326" x2="482" y2="645" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD9BF" />
+      <stop offset="1" stop-color="#F7B48A" />
+    </linearGradient>
+    <linearGradient id="skinSoft" x1="481" y1="400" x2="481" y2="606" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE4D2" />
+      <stop offset="1" stop-color="#FFC6A1" />
+    </linearGradient>
+    <linearGradient id="coat" x1="513" y1="678" x2="513" y2="912" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18273F" />
+      <stop offset="1" stop-color="#0C1220" />
+    </linearGradient>
+    <linearGradient id="collar" x1="426" y1="685" x2="575" y2="827" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE" />
+      <stop offset="1" stop-color="#BAE6FD" />
+    </linearGradient>
+  </defs>
+</svg>
